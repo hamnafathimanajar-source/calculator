@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>Calculator
+    </title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main class="calculator">
+        <h1> Calculator</h1>
+        <input type="number" id="num1" placeholder="first number">
+        <br><br>
+        <input type="number" id="num2" placeholder="second number">
+        <br><br>
+        <button onclick="addnumbers()">Add</button>
+        <button onclick="subnumbers()">Subtract</button>
+        <button onclick="multinumbers()">Multiply</button>
+        <button onclick="divnumbers()">Division</button>
+        <h2 id="Result"></h2>
+        </main>
+        <script>
+            function addnumbers(){
+                let a=Number(document.getElementById("num1").value);
+                let b=Number(document.getElementById("num2").value);
+                let sum=a+b;
+                document.getElementById("Result").innerHTML="Result:"+sum;
+            }
+            function subnumbers(){
+                let a=Number(document.getElementById("num1").value);
+                let b=Number(document.getElementById("num2").value);
+                let diff=a-b;
+                document.getElementById("Result").innerHTML="Result:"+diff;
+            }
+            function multinumbers(){
+                let a=Number(document.getElementById("num1").value);
+                let b=Number(document.getElementById("num2").value);
+                let product=a*b;
+                document.getElementById("Result").innerHTML="Result:"+product;
+            }
+            function divnumbers(){
+                let a=Number(document.getElementById("num1").value);
+                let b=Number(document.getElementById("num2").value);
+                let quotient=a/b;
+                document.getElementById("Result").innerHTML="Result:"+quotient;
+            }
+        </script>
+    </body>
+</html>

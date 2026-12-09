@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>Subtraction Calculator
+    </title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main class="calculator">
+        <h1>Subtraction Calculator</h1>
+        <input type="number" id="num1" placeholder="first number">
+        <br><br>
+        <input type="number" id="num2" placeholder="second number">
+        <br><br>
+        <button onclick="subtractnumbers()">Subtract</button>
+        <h2 id="Result"></h2>
+        </main>
+        <script>
+            function subtractnumbers(){
+                let a=Number(document.getElementById("num1").value);
+                let b=Number(document.getElementById("num2").value);
+                let difference=a-b;
+                document.getElementById("Result").innerHTML="Result:"+difference;
+            }
+        </script>
+    </body>
+</html>
